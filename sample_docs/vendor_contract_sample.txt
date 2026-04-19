@@ -1,0 +1,19 @@
+MASTER SERVICES AGREEMENT (Sample)
+
+1. Data Security
+Vendor will implement reasonable safeguards. Data breach notices will be provided as soon as practical.
+No explicit encryption standard is stated.
+
+2. Confidentiality
+Parties agree to keep information confidential during the agreement term.
+No post-termination survival period is defined.
+
+3. Liability
+Vendor shall have unlimited liability for all direct and indirect damages arising from this agreement.
+
+4. Termination
+Customer may terminate for cause after 45 days of written notice and cure period.
+No termination for convenience clause is included.
+
+5. Governing Law
+This agreement is governed by the laws of California. Disputes will be settled by binding arbitration.
